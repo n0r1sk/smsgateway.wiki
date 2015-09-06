@@ -1,3 +1,3 @@
 Welcome to the smsgateway wiki!
 
-You can find an overview about the components on this [page](https://github.com/n0r1sk/smsgateway/wiki/Components)
+Please have a look inside the menu on the right side to dive into the smsgateway.
