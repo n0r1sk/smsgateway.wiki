@@ -3,7 +3,8 @@
 [Components](https://github.com/n0r1sk/smsgateway/wiki/Components)
 
 ### Installation
-[Setup](https://github.com/n0r1sk/smsgateway/wiki/Setup)
+[Setup](https://github.com/n0r1sk/smsgateway/wiki/Setup)  
+[Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
 
 ### WIS
 
