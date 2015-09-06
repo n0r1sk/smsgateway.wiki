@@ -7,6 +7,7 @@
 [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
 
 ### WIS
+[Screenshots](https://github.com/n0r1sk/smsgateway/wiki/WIS-screenshots)
 
 ### PIS
 
