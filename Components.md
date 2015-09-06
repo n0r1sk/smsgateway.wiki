@@ -1,0 +1,1 @@
+The smsgateway consists of three components.
