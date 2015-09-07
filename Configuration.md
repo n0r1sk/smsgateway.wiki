@@ -3,9 +3,10 @@ Configuration documentation
 # [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
-WARNING ... 
+WARNING ...  
 DEBUG ... 
-* logdirectory
+* logdirectory  
+Has to be an absolut path to the log directory. Fallback is local log directory
 * logfile
 * logfiledaysback
 * key
