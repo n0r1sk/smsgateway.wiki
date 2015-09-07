@@ -1,7 +1,10 @@
 Configuration documentation
 
-# [DEFAULT]
+# [DEFAULT]  
+Each of these values can be overwritten in the specific sections below.  
 * loglevel  
+WARNING ... 
+DEBUG ... 
 * logdirectory
 * logfile
 * logfiledaysback
