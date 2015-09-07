@@ -8,10 +8,27 @@ Configuration documentation
 * key
 
 # [db]
+* dbname
+* loglevel
+* logfile
+* dbttl
 
 # [pis]
+* loglevel
+* logfile
+* pisid
+* ipaddress
+* port
+* wisurllist
+* retrywisurl
+* retrywait
+* maxwaitpid
 
 # [pid]
+* pidid
+* loglevel
+* logfile
+* modemlist
 ```json
 [
   {
@@ -34,5 +51,21 @@ Configuration documentation
   }
 ]
 ```
-# [wis]
+* pisurllist
+* retrypisurl
+* retrywait
+* testmode
 
+# [wis]
+* password
+* salt
+* wisid
+* ipaddress
+* port
+* loglevel
+* logfile
+* peers
+* cleanupseconds
+* ldapserver
+* ldapbasedn
+* ldapusers
