@@ -6,7 +6,7 @@ Each of these values can be overwritten in the specific sections below.
 WARNING ...  
 DEBUG ... 
 * logdirectory  
-Has to be an absolut path to the log directory. Fallback is local log directory
+Has to be an absolut path to the log directory. Fallback is the local log directory.
 * logfile
 * logfiledaysback
 * key
