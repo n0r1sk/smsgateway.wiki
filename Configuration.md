@@ -4,3 +4,12 @@ Configuration documentation
 * loglevel  
 testasdfjweinhgvinw adg wretg arfg
 * blub
+
+# [db]
+
+# [pis]
+
+# [pid]
+
+# [wis]
+
