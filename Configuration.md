@@ -2,8 +2,10 @@ Configuration documentation
 
 # [DEFAULT]
 * loglevel  
-testasdfjweinhgvinw adg wretg arfg
-* blub
+* logdirectory
+* logfile
+* logfiledaysback
+* key
 
 # [db]
 
