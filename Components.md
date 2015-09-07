@@ -1,5 +1,9 @@
 The smsgateway consists of three components. These components can be run on the same hardware or on multiple boxes. The components allow you to scale the software up to your needs.
 
+# Overview
+A graphical overview of the used components described below.    
+<img src="https://github.com/n0r1sk/smsgateway/wiki/images/smsgw_dia.png" width=400px>  
+
 # WIS component
 The WIS component serves the rest based web interfaces and the user frontend for sms research.
 
