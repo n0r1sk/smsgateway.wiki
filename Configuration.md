@@ -7,13 +7,13 @@ WARNING ...
 DEBUG ...  
 ```sample: loglevel = WARNING```
 * logdirectory  
-Has to be an absolut path to the log directory. Fallback is the local log directory.  
+Has to be an absolute path to the log directory. Fallback is the local log directory.  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
 The file where the logs have to be written.  
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
-How many days the logfile should keep as history.  
+How many days the logfile should be kept as history.  
 ```sample: logfiledaysback = 7```
 * key  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
@@ -23,13 +23,13 @@ Communication key for data transfer encryption. Has to be the same key on every 
 General database settings.
 * dbname  
 The name for the SMS database.  
-```sample: smsgw_db```
+```sample: dbname = smsgw_db```
 * loglevel  
 As in [DEFAULT] only for this section.  
 * logfile  
 As in [DEFAULT] only for this section.
 * dbttl  
-Defines the time in seconds how long the SMS should be kept in database.
+Defines the time in seconds how long the SMS should be kept in database.  
 ```sample: dbttl = 34560000 (for 400 days)```
 
 # [pis]
