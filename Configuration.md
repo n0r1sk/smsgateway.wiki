@@ -31,6 +31,7 @@ As in [DEFAULT] only for this section.
 * logfile
 As in [DEFAULT] only for this section.
 * pisid
+The ID of the P
 * ipaddress
 * port
 * wisurllist
