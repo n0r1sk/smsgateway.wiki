@@ -24,26 +24,39 @@ As in [DEFAULT] only for this section.
 As in [DEFAULT] only for this section.
 * dbttl  
 Defines the time in seconds how long the SMS should be kept in database.
+sample for 400 days: 34560000
 
 # [pis]
-* loglevel
+* loglevel  
 As in [DEFAULT] only for this section.
-* logfile
+* logfile  
 As in [DEFAULT] only for this section.
-* pisid
-The ID of the P
-* ipaddress
-* port
-* wisurllist
-* retrywisurl
-* retrywait
-* maxwaitpid
+* pisid  
+A distinct ID for the Pi Server.
+* ipaddress  
+The ipaddress for the Pi Server.  
+sample: ipaddress = 10.0.0.20
+* port  
+The port on which the Pi Server should be reachable for the web socket connection to the Pi Daemon.  
+sample: port = 7788
+* wisurllist  
+An URL list for the Web Interface Server/s.  
+sample: wisurllist = [{"url": "http://10.0.0.24:7777"}, {"url": "http://10.0.0.25:7777"}]
+* retrywisurl  
+Number of retries before switching to the next Web Interface Server in the wisurllist  
+sample: retrywisurl = 2
+* retrywait  
+Seconds to wait between retries.  
+sample: retrywait = 5
+* maxwaitpid  
+Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is exceeded an error is send to the Web Interface Server.  
+sample: maxwaitpid = 120
 
 # [pid]
 * pidid
-* loglevel
+* loglevel  
 As in [DEFAULT] only for this section.
-* logfile
+* logfile  
 As in [DEFAULT] only for this section.
 * modemlist
 ```json
@@ -79,9 +92,9 @@ As in [DEFAULT] only for this section.
 * wisid
 * ipaddress
 * port
-* loglevel
+* loglevel  
 As in [DEFAULT] only for this section.
-* logfile
+* logfile  
 As in [DEFAULT] only for this section.
 * peers
 * cleanupseconds
