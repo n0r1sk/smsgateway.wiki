@@ -5,7 +5,7 @@ Each of these values can be overwritten in the specific sections below.
 * loglevel  
 WARNING ...  
 DEBUG ...  
-sample: loglevel = WARNING
+```sample: loglevel = WARNING```
 * logdirectory  
 Has to be an absolut path to the log directory. Fallback is the local log directory.  
 sample: logdirectory = /var/log/smsgw/
