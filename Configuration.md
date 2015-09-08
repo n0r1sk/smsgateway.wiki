@@ -122,23 +122,23 @@ This is for testing only, remove this line in production.
 As in [DEFAULT] only for this section.
 * logfile  
 As in [DEFAULT] only for this section.
-* password
+* password  
 ```sample: ```
-* salt
+* salt  
 ```sample: ```
-* wisid
+* wisid  
 ```sample: ```
-* ipaddress
+* ipaddress  
 ```sample: ```
-* port
+* port  
 ```sample: ```
-* peers
+* peers  
 ```sample: ```
-* cleanupseconds
+* cleanupseconds  
 ```sample: ```
-* ldapserver
+* ldapserver  
 ```sample: ```
-* ldapbasedn
+* ldapbasedn  
 ```sample: ```
-* ldapusers
+* ldapusers  
 ```sample: ```
