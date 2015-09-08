@@ -68,9 +68,17 @@ As in [DEFAULT] only for this section.
 A distinct ID for the Pi Daemon.  
 ```sample: pidid = pid_1```
 * modemlist  
-Append "fallback" to the regular expression to provide a fallback modem in case of no target number match.  
+** modemid  
+** regex  
+Append "fallback" to the regular expression "regex" to provide a fallback modem in case of no target number match.  
+** lbfactor  
 Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
-```sample: modemlist = modemlist = [{"modemid":"00436760000000", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"00436761111111", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2 use null for no pin"}]```  
+** pin  
+Use null for no PIN.  
+** gammusection  
+** ctryexitcode  
+** modemname  
+```sample: modemlist = modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]```  
 Here is again the sample for better json reading.  
 ```json
 [
