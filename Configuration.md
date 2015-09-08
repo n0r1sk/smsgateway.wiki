@@ -68,11 +68,11 @@ As in [DEFAULT] only for this section.
 A distinct ID for the Pi Daemon.  
 ```sample: pidid = pid_1```
 * modemlist  
-** modemid  
-Usually the mobile phone number for that SIM card but could also be a self defined name.
-** regex  
-List the country codes which should be handled by this modem as an regular expression.
-Append "fallback" to the regular expression "regex" to provide a fallback modem in case of no target number match.  
+** _modemid_  
+  Usually the mobile phone number for that SIM card but could also be a self defined name.  
+** _regex_  
+  List the country codes which should be handled by this modem as an regular expression.
+  Append "fallback" to the regular expression "regex" to provide a fallback modem in case of no target number match.  
 ** lbfactor  
 Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
 ** pin  
