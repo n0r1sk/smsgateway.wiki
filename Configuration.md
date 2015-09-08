@@ -123,22 +123,22 @@ As in [DEFAULT] only for this section.
 * logfile  
 As in [DEFAULT] only for this section.
 * password
-```sample:```
+```sample: ```
 * salt
-```sample:```
+```sample: ```
 * wisid
-```sample:```
+```sample: ```
 * ipaddress
-```sample:```
+```sample: ```
 * port
-```sample:```
+```sample: ```
 * peers
-```sample:```
+```sample: ```
 * cleanupseconds
-```sample:```
+```sample: ```
 * ldapserver
-```sample:```
+```sample: ```
 * ldapbasedn
-```sample:```
+```sample: ```
 * ldapusers
-```sample:```
+```sample: ```
