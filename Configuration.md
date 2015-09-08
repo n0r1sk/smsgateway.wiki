@@ -61,17 +61,17 @@ Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is e
 
 # [pid]
 * loglevel  
-As in [DEFAULT] only for this section.
+As in [DEFAULT] only for this section.  
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT] only for this section.  
 * pidid
 A distinct ID for the Pi Daemon.  
 ```sample: pidid = pid_1```
-* modemlist
+* modemlist  
 Append "fallback" to the regular expression to provide a fallback modem in case of no target number match.  
-Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)
+Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
 ```sample: modemlist = modemlist = [{"modemid":"00436760000000", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"00436761111111", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2 use null for no pin"}]```  
-Here is again the sample for better json reading.
+Here is again the sample for better json reading.  
 ```json
 [
   {
