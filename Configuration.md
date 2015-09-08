@@ -8,8 +8,11 @@ DEBUG ...
 * logdirectory  
 Has to be an absolut path to the log directory. Fallback is the local log directory.
 * logfile
+The file where the logs have to be written.
 * logfiledaysback
+How many days the logfile should keep as history.
 * key
+Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.
 
 # [db]
 * dbname
