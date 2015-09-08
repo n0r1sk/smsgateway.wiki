@@ -8,29 +8,29 @@ DEBUG ...
 ```sample: loglevel = WARNING```
 * logdirectory  
 Has to be an absolut path to the log directory. Fallback is the local log directory.  
-sample: logdirectory = /var/log/smsgw/
+```sample: logdirectory = /var/log/smsgw/```
 * logfile  
 The file where the logs have to be written.  
-sample: logfile = smsgw.log
+```sample: logfile = smsgw.log```
 * logfiledaysback  
 How many days the logfile should keep as history.  
-sample: logfiledaysback = 7
+```sample: logfiledaysback = 7```
 * key  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
-sample: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq
+```sample: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
 
 # [db]  
 General database settings.
 * dbname  
 The name for the SMS database.  
-sample: smsgw_db
+```sample: smsgw_db```
 * loglevel  
 As in [DEFAULT] only for this section.  
 * logfile  
 As in [DEFAULT] only for this section.
 * dbttl  
 Defines the time in seconds how long the SMS should be kept in database.
-sample: dbttl = 34560000 (for 400 days)
+```sample: dbttl = 34560000 (for 400 days)```
 
 # [pis]
 * loglevel  
@@ -39,25 +39,25 @@ As in [DEFAULT] only for this section.
 As in [DEFAULT] only for this section.
 * pisid  
 A distinct ID for the Pi Server.  
-sample: pisid = pis_1
+```sample: pisid = pis_1```
 * ipaddress  
 The ipaddress for the Pi Server.  
-sample: ipaddress = 10.0.0.20
+```sample: ipaddress = 10.0.0.20```
 * port  
 The port on which the Pi Server should be reachable for the web socket connection to the Pi Daemon.  
-sample: port = 7788
+```sample: port = 7788```
 * wisurllist  
 An URL list for the Web Interface Server/s.  
-sample: wisurllist = [{"url": "http://10.0.0.24:7777"}, {"url": "http://10.0.0.25:7777"}]
+```sample: wisurllist = [{"url": "http://10.0.0.24:7777"}, {"url": "http://10.0.0.25:7777"}]```
 * retrywisurl  
 Number of retries before switching to the next Web Interface Server in the wisurllist  
-sample: retrywisurl = 2
+```sample: retrywisurl = 2```
 * retrywait  
 Seconds to wait between retries.  
-sample: retrywait = 5
+```sample: retrywait = 5```
 * maxwaitpid  
 Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is exceeded an error is send to the Web Interface Server.  
-sample: maxwaitpid = 120
+```sample: maxwaitpid = 120```
 
 # [pid]
 * pidid
