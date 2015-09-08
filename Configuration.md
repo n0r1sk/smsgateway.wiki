@@ -27,7 +27,9 @@ Defines the time in seconds how long the SMS should be kept in database.
 
 # [pis]
 * loglevel
+As in [DEFAULT] only for this section.
 * logfile
+As in [DEFAULT] only for this section.
 * pisid
 * ipaddress
 * port
@@ -39,7 +41,9 @@ Defines the time in seconds how long the SMS should be kept in database.
 # [pid]
 * pidid
 * loglevel
+As in [DEFAULT] only for this section.
 * logfile
+As in [DEFAULT] only for this section.
 * modemlist
 ```json
 [
@@ -75,7 +79,9 @@ Defines the time in seconds how long the SMS should be kept in database.
 * ipaddress
 * port
 * loglevel
+As in [DEFAULT] only for this section.
 * logfile
+As in [DEFAULT] only for this section.
 * peers
 * cleanupseconds
 * ldapserver
