@@ -14,11 +14,16 @@ How many days the logfile should keep as history.
 * key  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.
 
-# [db]
-* dbname
-* loglevel
-* logfile
-* dbttl
+# [db]  
+General database settings.
+* dbname  
+The name for the SMS database.
+* loglevel  
+As in [DEFAULT] only for this section.
+* logfile  
+As in [DEFAULT] only for this section.
+* dbttl  
+Defines the time in seconds how long the SMS should be kept in database.
 
 # [pis]
 * loglevel
