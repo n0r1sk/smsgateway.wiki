@@ -73,15 +73,15 @@ A distinct ID for the Pi Daemon.
 ** _regex_  
   List the country codes which should be handled by this modem as an regular expression.
   Append "fallback" to the regular expression "regex" to provide a fallback modem in case of no target number match.  
-** lbfactor  
-Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
-** pin  
-Use null for no PIN.  
-** gammusection  
-** ctryexitcode  
-** modemname  
-A description for the modem.
-```sample: modemlist = modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]```  
+** _lbfactor_  
+  Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
+** _pin_  
+  Use null for no PIN.  
+** _gammusection_  
+** _ctryexitcode_  
+** _modemname_  
+A description for the modem.    
+```sample: modemlist = modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]```    
 Here is again the sample for better json reading.  
 ```json
 [
