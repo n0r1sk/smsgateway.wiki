@@ -21,13 +21,13 @@ Communication key for data transfer encryption. Has to be the same key on every 
 
 # [db]  
 General database settings.
-* dbname  
-The name for the SMS database.  
-```sample: dbname = smsgw_db```
 * loglevel  
 As in [DEFAULT] only for this section.  
 * logfile  
 As in [DEFAULT] only for this section.
+* dbname  
+The name for the SMS database.  
+```sample: dbname = smsgw_db```
 * dbttl  
 Defines the time in seconds how long the SMS should be kept in database.  
 ```sample: dbttl = 34560000 (for 400 days)```
@@ -60,11 +60,11 @@ Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is e
 ```sample: maxwaitpid = 120```
 
 # [pid]
-* pidid
 * loglevel  
 As in [DEFAULT] only for this section.
 * logfile  
 As in [DEFAULT] only for this section.
+* pidid
 * modemlist
 ```json
 [
@@ -94,15 +94,15 @@ As in [DEFAULT] only for this section.
 * testmode
 
 # [wis]
+* loglevel  
+As in [DEFAULT] only for this section.
+* logfile  
+As in [DEFAULT] only for this section.
 * password
 * salt
 * wisid
 * ipaddress
 * port
-* loglevel  
-As in [DEFAULT] only for this section.
-* logfile  
-As in [DEFAULT] only for this section.
 * peers
 * cleanupseconds
 * ldapserver
