@@ -123,6 +123,7 @@ As in [DEFAULT] only for this section.
 * logfile  
 As in [DEFAULT] only for this section.
 * password  
+asdasdasdasdasdasd
 ```sample: ```
 * salt  
 ```sample: ```
