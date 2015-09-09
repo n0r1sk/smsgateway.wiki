@@ -3,18 +3,20 @@ Configuration documentation
 # [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
-WARNING ...  
-DEBUG ...  
-```sample: loglevel = WARNING```
+WARNING / DEBUG  
+```default: loglevel = WARNING```
 * logdirectory  
-Has to be an absolute path to the log directory. Fallback is the local log directory.  
+Has to be an absolute path to the log directory.  
+```default is the local log directory in the specific module directory (pid/pis/wis).```  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
-The file where the logs have to be written.  
+The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.  
+```default is the name of the module (pid/pis/wis) ending with the file extension ".log"```
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
 How many days the logfile should be kept as history.  
-```sample: logfiledaysback = 7```
+```default: logfiledaysback = 7```
+```sample: logfiledaysback = 31```
 * key  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
 ```sample: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
@@ -22,9 +24,9 @@ Communication key for data transfer encryption. Has to be the same key on every 
 # [db]  
 General database settings.
 * loglevel  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * dbname  
 The name for the SMS database.  
 ```sample: dbname = smsgw_db```
@@ -34,9 +36,9 @@ Defines the time in seconds how long the SMS should be kept in database.
 
 # [pis]
 * loglevel  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * pisid  
 A distinct ID for the Pi Server.  
 ```sample: pisid = pis_1```
@@ -61,9 +63,9 @@ Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is e
 
 # [pid]
 * loglevel  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * logfile  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * pidid
 A distinct ID for the Pi Daemon.  
 ```sample: pidid = pid_1```
@@ -119,9 +121,9 @@ This is for testing only, remove this line in production.
 
 # [wis]
 * loglevel  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * password  
 This password is used as password for the root user which is automatically created on system startup.   
 Therefore the root user is always present on each system. Please choose the password and the salt wisely! This password including the salt is hashed with the Python ```hashlib.sha512()``` function. Afterwards the result will be BASE64 encoded via Python ```hexdigest``` function.   
