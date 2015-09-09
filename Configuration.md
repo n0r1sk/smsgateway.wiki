@@ -24,9 +24,9 @@ Communication key for data transfer encryption. Has to be the same key on every 
 # [db]  
 General database settings.
 * loglevel  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * dbname  
 The name for the SMS database.  
 ```sample: dbname = smsgw_db```
@@ -36,9 +36,9 @@ Defines the time in seconds how long the SMS should be kept in database.
 
 # [pis]
 * loglevel  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * pisid  
 A distinct ID for the Pi Server.  
 ```sample: pisid = pis_1```
@@ -63,9 +63,9 @@ Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is e
 
 # [pid]
 * loglevel  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * logfile  
-As in [DEFAULT] only for this section.  
+As in [DEFAULT], only for this section.  
 * pidid
 A distinct ID for the Pi Daemon.  
 ```sample: pidid = pid_1```
@@ -121,9 +121,9 @@ This is for testing only, remove this line in production.
 
 # [wis]
 * loglevel  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * logfile  
-As in [DEFAULT] only for this section.
+As in [DEFAULT], only for this section.
 * password  
 This password is used as password for the root user which is automatically created on system startup.   
 Therefore the root user is always present on each system. Please choose the password and the salt wisely! This password including the salt is hashed with the Python ```hashlib.sha512()``` function. Afterwards the result will be BASE64 encoded via Python ```hexdigest``` function.   
