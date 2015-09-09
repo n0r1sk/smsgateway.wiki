@@ -117,7 +117,7 @@ Seconds to wait between retries.
 This is for testing only, remove this line in production.  
 ```sample: testmode = On```
 
-# [wis]<a id="documentation-wis">
+# [wis](#abcde)
 * loglevel  
 As in [DEFAULT] only for this section.
 * logfile  
