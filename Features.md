@@ -14,3 +14,4 @@ Now this new version of the smsgateway has a lot of additional features and func
 + Encrypted server to server communication
 + Loadbalancing of the REST interface through Apache httpd reverse proxy possible
 + Scalability and availability
++ Use any modem that is supported by the [gammu library](http://wammu.eu/)
