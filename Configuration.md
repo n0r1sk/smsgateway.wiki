@@ -3,18 +3,20 @@ Configuration documentation
 # [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
-WARNING ...  
-DEBUG ...  
-```sample: loglevel = WARNING```
+WARNING / DEBUG  
+```default: loglevel = WARNING```
 * logdirectory  
-Has to be an absolute path to the log directory. Fallback is the local log directory.  
+Has to be an absolute path to the log directory.  
+```default is the local log directory in the specific module directory (pid/pis/wis).```  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
-The file where the logs have to be written.  
+The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.  
+```default is the name of the module (pid/pis/wis) ending with the file extension ".log"```
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
 How many days the logfile should be kept as history.  
-```sample: logfiledaysback = 7```
+```default: logfiledaysback = 7```
+```sample: logfiledaysback = 31```
 * key  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
 ```sample: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
