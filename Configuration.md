@@ -135,25 +135,39 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> salt = 'areallyfunnysalt'
 >>> hashlib.sha512((password + salt).encode('utf-8')).hexdigest()
 '9dfaea089c26c155f377f67650ce60e45a2206af4e74a40145ed99c48431a5bcad9b21c4b6dd4deeee76ee32416278fda6b9fc104a7f379489f7baacac008d65'
-```
+```    
 The resulting hash can be used as password if you set the salt option value to that one used on creation.    
 ```sample: 9dfaea089c26c155f377f67650ce60e45a2206af4e74a40145ed99c48431a5bcad9b21c4b6dd4deeee76ee32416278fda6b9fc104a7f379489f7baacac008d65```
 * salt  
-The salt is used during the password hashing process and is also used to verify the password.
+The salt is used during the password hashing process and is also used to verify the password.  
 ```sample: areallyfunnysalt```
 * wisid  
-```sample: ```
+The wisid should be set to an unique value inside the smsgateway infrastructure. It will be displayed on the web gui as modems are connected through PIS servers.  
+```sample: wis1```  
+<img src="https://github.com/n0r1sk/smsgateway/wiki/images/smsgw-wis-wisid.png">
 * ipaddress  
-```sample: ```
+This defines the ipaddress which is used by the smsgateway for the WIS module.  
+```default: 127.0.0.1```  
+```sample: 192.168.0.1```
 * port  
-```sample: ```
+This defines the port which is used by the smsgateway for the WIS module.  
+```default: 8888```  
+```sample: 7788```
 * peers  
-```sample: ```
+The peer list defines the WIS peers in the smsgateway setup. If this is a single smsgateway installation you must not specify anything. If you are running the smsgateway in a multiple WIS environment you should at least specify one WIS peer. You must not specify all other WIS instances but you could if you like. The peer list is used on startup to contact at least another WIS to retrieve the the routing table with the actual existing modem routes. The format of this value is a JSON array of dictionary entries.  
+```default: [{}]```  
+```sample: [{"url": "http://192.168.0.2:8888"}]```
 * cleanupseconds  
-```sample: ```
+The cleanupseconds configuration is used to delete SMS messages from the SMS SQlite table of this WIS instance. Every SMS older than this number of seconds will be deleted.  
+```default: 86400```  
+```sample: 5184000```
 * ldapserver  
-```sample: ```
+This configuration item sets the LDAP server which is used for user login search. This could be an FQDN or ip address. Please make sure that the LDAP server is reachable. LDAP login is always used if you use another user name than root for login.  
+```sample: ldap.mydomain.com```
 * ldapbasedn  
-```sample: ```
+The basedn is used to allocate the users in the LDAP directory.
+```sample: ou=USERS```
 * ldapusers  
-```sample: ```
+Specify a JSON list of users who are authorized to login through LDAP.  
+```default: []```  
+```sample: ["User01", "User02", "User03"]```
