@@ -24,6 +24,18 @@ After sending your request you could receive one of the following answers:
 </SmsSendReturn>
 ```
 ## Parameter description
+* content  
+The content must be URL and UTF-8 encoded if you are using other letters than ASCII. UTF-8 sample chess sign:   
+```sample: %E2%99%9e```
+* priority  
+Must be an positive integer number. The higher the priority the earlier the SMS will be send. The ordering is made through an order by in the SQlite sql statement.    
+```sample: 1```
+* mobile  
+The mobile number to send the SMS to. It must not start with a + sign nor with additional zeros!    
+```sample: 43664987654321```
+* appid
+An appid which will be shown up in the web gui.    
+```sample: myappid```
 
 # JSON based interface
 TBD.
