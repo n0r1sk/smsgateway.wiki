@@ -8,6 +8,7 @@
 ### WIS
 * [About](https://github.com/n0r1sk/smsgateway/wiki/WIS-about)  
 * [Screenshots](https://github.com/n0r1sk/smsgateway/wiki/WIS-screenshots)
+* [Sending SMS](https://github.com/n0r1sk/smsgateway/wiki/WIS-sending-sms)
 * [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration#wis)
 
 ### PIS
