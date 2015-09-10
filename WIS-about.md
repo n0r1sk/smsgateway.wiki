@@ -28,4 +28,4 @@ The router thread is responsible for distributing and receiving routes. This inc
 The PIS server sends a register request to the WIS server including an UUID. This UUID will be filled up with additional information and stored as routing information inside the memory based SQlite table. This information will be distributed and managed by the router thread.
 
 # SMS interfaces
-To send an SMS you have to trigger a special URL. In the future it is planned to provide a JSON based rest interface in addition.
+[To send an SMS you have to trigger a special URL](https://github.com/n0r1sk/smsgateway/wiki/WIS-sending-sms). In the future it is planned to provide a JSON based rest interface in addition.
