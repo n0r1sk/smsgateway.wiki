@@ -165,12 +165,16 @@ The peer list defines the WIS peers in the smsgateway setup. If this is a single
 The cleanupseconds configuration is used to delete SMS messages from the SMS SQlite table of this WIS instance. Every SMS older than this number of seconds will be deleted.  
 ```default: 86400```  
 ```sample: 5184000```
+*ldapenable
+Enable LDAP login. If not specified LDAP login is disabled.  
+```default: false```
+```sample: true```  
 * ldapserver  
-This configuration item sets the LDAP server which is used for user login search. This could be an FQDN or ip address. Please make sure that the LDAP server is reachable. LDAP login is always used if you use another user name than root for login.  
+This configuration item sets the LDAP server which is used for user login search. This could be an FQDN or ip address. Please make sure that the LDAP server is reachable.   
 ```sample: ldap.mydomain.com```
 * ldapbasedn  
 The basedn is used to allocate the users in the LDAP directory.
-```sample: ou=USERS```
+```sample: ou=USERS```   
 * ldapusers  
 Specify a JSON list of users who are authorized to login through LDAP.  
 ```default: []```  
