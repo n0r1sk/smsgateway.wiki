@@ -129,6 +129,7 @@ This password is used as password for the root user which is automatically creat
 Therefore the root user is always present on each system. Please choose the password and the salt wisely! This password including the salt is hashed with the Python ```hashlib.sha512()``` function. Afterwards the result will be BASE64 encoded via Python ```hexdigest``` function.   
 The resulting hash can be used as password if you set the salt option value to that one used on creation.    
 To generate a new password witch can be used here see the following example:    
+```default: AAAAAAAA```   
 ```sample: 9dfaea089c26c155f377f67650ce60e45a2206af4e74a40145ed99c48431a5bcad9b21c4b6dd4deeee76ee32416278fda6b9fc104a7f379489f7baacac008d65```    
 ```python
 Python 3.4.3 (default, Mar 25 2015, 17:13:50)
@@ -144,6 +145,7 @@ Type "help", "copyright", "credits" or "license" for more information.
   
 * salt  
 The salt is used during the password hashing process and is also used to verify the password.  
+```default: BBBBBBBB```    
 ```sample: areallyfunnysalt```
 * wisid  
 The wisid should be set to an unique value inside the smsgateway infrastructure. It will be displayed on the web gui as modems are connected through PIS servers.  
