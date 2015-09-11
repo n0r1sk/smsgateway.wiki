@@ -165,7 +165,7 @@ The peer list defines the WIS peers in the smsgateway setup. If this is a single
 The cleanupseconds configuration is used to delete SMS messages from the SMS SQlite table of this WIS instance. Every SMS older than this number of seconds will be deleted.  
 ```default: 86400```  
 ```sample: 5184000```
-*ldapenable
+* ldapenable
 Enable LDAP login. If not specified LDAP login is disabled.  
 ```default: false```
 ```sample: true```  
