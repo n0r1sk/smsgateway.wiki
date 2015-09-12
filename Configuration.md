@@ -182,18 +182,18 @@ Specify a JSON list of users who are authorized to login through LDAP.
 ```default: []```  
 ```sample: ["User01", "User02", "User03"]```
 * sslenabled
-Enable SSL (https) encryption for the web gui and web services.
-```defautl: false```   
+Enable SSL (https) encryption for the web gui and web services.   
+```default: false```   
 ```sample: true```   
 * sslcertificate
-Specify the path and name to the certificate file. Please be aware that we are distribution a certificate including the private key. This is a security problem and the certificate should only be used for testing purposed.
+Specify the path and name to the certificate file. Please be aware that we are distribution a certificate including the private key. This is a security problem and the certificate should only be used for testing purposed.   
 ```default: no default value```   
 ```sample: ssl/cert.pem```   
 * sslprivatekey
-Specify the path and name to the key file. Please be aware that we are distribution a certificate including the private key. This is a security problem and the certificate should only be used for testing purposed.
+Specify the path and name to the key file. Please be aware that we are distribution a certificate including the private key. This is a security problem and the certificate should only be used for testing purposed.   
 ```default: no default value```    
 ```sample: ssl/privkey.pem```   
 * sslcertificatechain
-Specify the path and name to the certificate chain file
+Specify the path and name to the certificate chain file.   
 ```default: no default value```    
 ```sample: ssl/chain.pem```   
