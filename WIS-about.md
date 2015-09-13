@@ -1,6 +1,8 @@
 _**CAUTION! FOR SECURITY REASONS IT IS AN ABSOLUTLY MUST THAD YOU RUN THE WIS SERVER SSL (HTTPS) ENCRYPTED! CAUTION!**_
 
-_The data inside the server to server communication interfaces is AES entrypted but without SSL (connection encryption) it is possible, that someone could catch this data traffic. It may be impossible that the data itsself gets decrypted but without SSL it is possible to replay the AES encrypted requests whitch can cause various effects!_
+_The data inside the server to server communication interfaces is AES entrypted but without SSL (connection encryption) it is possible, that someone could catch this data. It may be impossible that the data itsself gets decrypted but without SSL it is possible to replay the AES encrypted requests whitch can cause various effects!_  
+
+_For example, during a common communication sequence the follwing data may be transferd: ```u+qFBmiLizCGqSQVww34jGo95Md7etBUc9DpqmVFzeM=```. Without SSL connection encryption (https) someone could catch this sequence because the communication itself it not encryped. The bad guy does not know what this data means but it will be possible to replay it!_
 
 The WIS component of the smsgateway includes two main features.
 * Providing a web gui for unsers
