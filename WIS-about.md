@@ -1,3 +1,5 @@
+**FOR SECURITY REASONS IT IS AN ABSOLUTLY MUST THAD YOU RUN THE WIS SERVER SSL (HTTPS) ENCRYPTED!**
+
 The WIS component of the smsgateway includes two main features.
 * Providing a web gui for unsers
 * Providing rest based web services for SMS operations  
