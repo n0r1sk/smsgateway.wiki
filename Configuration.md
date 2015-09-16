@@ -6,20 +6,20 @@ Each of these values can be overwritten in the specific sections below.
 CRITICAL / ERROR / WARNING / INFO / DEBUG
 ```default: loglevel = WARNING```
 * logdirectory  
-Has to be an absolute path to the log directory.  
-```default is the local log directory in the specific module directory (pid/pis/wis).```  
+Has to be an absolute path to the log directory ending in /.  
+```default: is the /logs directory which is located in the same directory as the smsgw.py```  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
-The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.  
-```default is the name of the module (pid/pis/wis) ending with the file extension ".log"```
+The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC. 
+```default: is the name of the configuration section name (db/pid/pis/wis) ending with the file extension ".log"```
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
 How many days the logfile should be kept as history.  
 ```default: logfiledaysback = 7```
 ```sample: logfiledaysback = 31```
 * key  
-Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
-```sample: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
+Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD. This has to be set in Production to a different value. See [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration).
+```default: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
 
 # [db]  
 General database settings.
