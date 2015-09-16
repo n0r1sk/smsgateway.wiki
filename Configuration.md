@@ -129,8 +129,8 @@ This password is used as password for the root user which is automatically creat
 Therefore the root user is always present on each system. Please choose the password and the salt wisely! This password including the salt is hashed with the Python ```hashlib.sha512()``` function. Afterwards the result will be BASE64 encoded via Python ```hexdigest``` function.   
 The resulting hash can be used as password if you set the salt option value to that one used on creation.    
 To generate a new password witch can be used here see the following example:    
-```default: AAAAAAAA```   
-```sample: 9dfaea089c26c155f377f67650ce60e45a2206af4e74a40145ed99c48431a5bcad9b21c4b6dd4deeee76ee32416278fda6b9fc104a7f379489f7baacac008d65```    
+```default: 20778ba41791cdc8ac54b4f1dab8cf7602a81f256cbeb9e782263e8bb00e01794d47651351e5873f9ac82868ede75aa6719160e624f02bba4df1f94324025058```   
+```sample: 20778ba41791cdc8ac54b4f1dab8cf7602a81f256cbeb9e782263e8bb00e01794d47651351e5873f9ac82868ede75aa6719160e624f02bba4df1f94324025058```    
 ```python
 Python 3.4.3 (default, Mar 25 2015, 17:13:50)
 [GCC 4.9.2 20150304 (prerelease)] on linux
@@ -139,14 +139,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> password = 'test'
 >>> salt = 'areallyfunnysalt'
 >>> hashlib.sha512((password + salt).encode('utf-8')).hexdigest()
-'9dfaea089c26c155f377f67650ce60e45a2206af4e74a40145ed99c48431a5bcad9b21c4b6dd4deeee76ee32416278fda6b9fc104a7f379489f7baacac008d65'
+'20778ba41791cdc8ac54b4f1dab8cf7602a81f256cbeb9e782263e8bb00e01794d47651351e5873f9ac82868ede75aa6719160e624f02bba4df1f94324025058'
 ```    
     
   
 * salt  
 The salt is used during the password hashing process and is also used to verify the password.  
-```default: BBBBBBBB```    
-```sample: areallyfunnysalt```
+```default: changeme```    
+```sample: changeme```
 * wisid  
 The wisid should be set to an unique value inside the smsgateway infrastructure. It will be displayed on the web gui as modems are connected through PIS servers.  
 ```sample: wis1```  
