@@ -4,11 +4,13 @@
 ### For all components
 + Python3 (Debian/Raspbian: ```sudo apt-get install python3```)
 + Python3-pip (Debian/Raspbian: ```sudo apt-get install python3-pip```)
-+ Git (Debian/Raspbian: ```sudo apt-get install git```)
++ Git (Debian/Raspbian: ```sudo apt-get install git```) 
+
 ### For PID only
 + USB-modeswitch (Debian/Raspbian: ```sudo apt-get install usb-modeswitch```)
 + If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian/Raspbian/Arch: ```vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
 + Gammu in Version 1.34.0 or higher (Arch: ```sudo pacman -S gammu```, Debian/Raspbian: ```get the code and compile it: ```)
+
 #### Compile Gammu 1.36.5 on Debain/Raspbian
 + ```apt-get install cmake```
 + ```wget "http://dl.cihar.com/gammu/releases/gammu-1.36.5.tar.bz2"```
