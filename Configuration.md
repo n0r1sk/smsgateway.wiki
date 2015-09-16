@@ -125,6 +125,7 @@ As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
 * password  
+** The default password is ```changeme``` - CHANGE IT!'  
 This password is used as password for the root user which is automatically created on system startup.   
 Therefore the root user is always present on each system. Please choose the password and the salt wisely! This password including the salt is hashed with the Python ```hashlib.sha512()``` function. Afterwards the result will be BASE64 encoded via Python ```hexdigest``` function.   
 The resulting hash can be used as password if you set the salt option value to that one used on creation.    
@@ -144,6 +145,7 @@ Type "help", "copyright", "credits" or "license" for more information.
     
   
 * salt  
+** The default salt is ```changeme``` - CHANGE IT!'  
 The salt is used during the password hashing process and is also used to verify the password.  
 ```default: changeme```    
 ```sample: changeme```
