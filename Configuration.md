@@ -202,8 +202,8 @@ This defines the ipaddress which is used by the smsgateway for the WIS module.
 ```sample: 192.168.0.1```
 * port  
 This defines the port which is used by the smsgateway for the WIS module.  
-```default: 8888```  
-```sample: 7788```
+```default: 7777```  
+```sample: 7777```
 * peers  
 The peer list defines the WIS peers in the smsgateway setup. If this is a single smsgateway installation you must not specify anything. If you are running the smsgateway in a multiple WIS environment you should at least specify one WIS peer. You must not specify all other WIS instances but you could if you like. The peer list is used on startup to contact at least another WIS to retrieve the the routing table with the actual existing modem routes. The format of this value is a JSON array of dictionary entries.  
 ```default: [{}]```  
