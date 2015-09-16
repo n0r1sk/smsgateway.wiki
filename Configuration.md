@@ -1,5 +1,7 @@
 Configuration documentation
 
+The file has to have section [db], [pis], [pid] and [wis]. Don't delete it.
+
 # [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
@@ -20,7 +22,7 @@ How many days the logfile should be kept as history.
 * key  
 **This is the default key - change this in production!**  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
-```default: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
+```default: key = 7D8FAA235238F8C2```
 
 # [db]  
 General database settings.
@@ -36,11 +38,11 @@ As in [DEFAULT], only for this section.
 Set it in [DEFAULT], not in here!
 * dbname  
 The name for the SMS sqlite database.  
-```default: dbname = n0r1sk_smsgateway```
+```default: dbname = n0r1sk_smsgateway```  
 ```sample: dbname = sms_db```
 * dbttl  
 Defines the time in seconds how long the SMS should be kept in database.  
-```default: is 90 days and dbttl = 7776000```
+```default: is 90 days and dbttl = 7776000```  
 ```sample: dbttl = 34560000 (for 400 days)```
 
 # [pis]
@@ -56,56 +58,69 @@ As in [DEFAULT], only for this section.
 Set it in [DEFAULT], not in here!
 * pisid  
 A distinct ID for the Pi Server.  
-```default: pisid = pis-dummy```
+```default: pisid = pis-dummy```  
 ```sample: pisid = pis_1```
 * ipaddress  
 The ipaddress for the Pi Server.  
-```default: ipaddress = 127.0.0.1```
+```default: ipaddress = 127.0.0.1```  
 ```sample: ipaddress = 10.0.0.20```
 * port  
 The port on which the Pi Server should be reachable for the web socket connection established by Pi Daemon. 
-```default: ipaddress = 7788```
+```default: ipaddress = 7788```  
 ```sample: port = 7788```
 * wisurllist  
 An URL list for the Web Interface Server/s.
-```default: wisurllist = [{"url": "http://127.0.0.1:7777"}]```
+```default: wisurllist = [{"url": "http://127.0.0.1:7777"}]```  
 ```sample: wisurllist = [{"url": "http://10.0.0.24:7777"}, {"url": "http://10.0.0.25:7777"}]```
 * retrywisurl  
 Number of retries before switching to the next Web Interface Server in the wisurllist  
-```default: retrywisurl = 2```
+```default: retrywisurl = 2```  
 ```sample: retrywisurl = 2```
 * retrywait  
 Seconds to wait between retries.  
-```default: retrywait = 5```
+```default: retrywait = 5```  
 ```sample: retrywait = 5```
 * maxwaitpid  
 Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is exceeded an error is send to the Web Interface Server.  
-```default: maxwaitpid = 10```
+```default: maxwaitpid = 10```  
 ```sample: maxwaitpid = 120```
 
 # [pid]
 * loglevel  
 As in [DEFAULT], only for this section.  
+* logdirectory  
+As in [DEFAULT], only for this section.
 * logfile  
-As in [DEFAULT], only for this section.  
-* pidid
+As in [DEFAULT], only for this section.
+* logfiledaysback 
+As in [DEFAULT], only for this section.
+* key
+Set it in [DEFAULT], not in here!
 A distinct ID for the Pi Daemon.  
+```default: pidid = pid_dummy```  
 ```sample: pidid = pid_1```
-* modemlist  
+* modemlist
+   Is a list of JSON modem values. All values are mandatory. You have to **set this before starting** the code.
 ** _modemid_  
   Usually the mobile phone number for that SIM card but could also be a self defined name.  
 ** _regex_  
   List the country codes which should be handled by this modem as an regular expression.
-  Append "fallback" to the regular expression "regex" to provide a fallback modem in case of no target number match.  
+  Append "fallback" to the regular expression "regex" to provide one ore more fallback modem in case of no target number match.  
 ** _lbfactor_  
   Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
 ** _pin_  
-  Use null for no PIN.  
+  Use **null** for no PIN.  
 ** _gammusection_  
-** _ctryexitcode_  
+  Set the section to use for modem communication using python gammu.  
+  0 for [gammu], 1 for [gammu1], etc.
+** _ctryexitcode_ 
+  This is added to each target number before sending.  
 ** _modemname_  
-A description for the modem.    
-```sample: modemlist = modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"3405", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]```    
+  A free text for the description of the modem. Also seen in WIS web gui.   
+```default: modemlist = [{}]```
+```sample: modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"1234", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]
+
+```    
 Here is again the sample for better json reading.  
 ```json
 [
@@ -130,15 +145,20 @@ Here is again the sample for better json reading.
 ]
 ```
 * pisurllist  
+  Set the websocket uri to one ore more PIS.
+```default: pisurllist = [{"url": "ws://127.0.0.1:7788"}]```  
 ```sample: pisurllist = [{"url": "ws://127.0.0.1:7788"}, {"url": "ws://127.0.0.1:7799"}]```
 * retrypisurl  
 Number of retries before switching to the next Pi Server in the pisurllist  
-```sample: retrypisurl = 2```
+```default: retrypisurl = 2```  
+```sample: retrypisurl = 5```
 * retrywait  
 Seconds to wait between retries.  
-```sample: retrywait = 5```
+```default: retrywait = 5```  
+```sample: retrywait = 15```
 * testmode  
-This is for testing only, remove this line in production.  
+This is for testing only. Special SMS content is used for special answers without the need of a modem.
+```default: testmode = Off```  
 ```sample: testmode = On```
 
 # [wis]
