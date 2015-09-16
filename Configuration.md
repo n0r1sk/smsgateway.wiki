@@ -1,8 +1,39 @@
 Configuration documentation
 
-The file has to have section [db], [pis], [pid] and [wis]. Don't delete it.
+Configuration files are located in the ```smsgateway/conf``` directory.
 
-# [DEFAULT]  
+# gammu.conf
+Use any modem that is supported by the [gammu library](http://wammu.eu/) and has [sms feature supported](http://wammu.eu/phones/search/?q=&feature=sms&submit=Search).  
+Find your modem there and see the suggested Configuration there.
+
+```default:``` Is prepared for 2 USB-modems with `at` connection and is tested with [HUAWEI E122](http://wammu.eu/phones/huawei/3938/)
+
+To see if gammu works with you stick try to
++ print modems information ```gammu -c conf/gammu.conf -s 0 identifygammu -c ./gammurc.conf identif```
++ check if a PIN is needed ```gammu -c conf/gammu.conf -s 0 getsecuritystatus```
++ set the PIN ```gammu -c conf/gammu.conf -s 0 entersecuritycode PIN 1234```
++ send a SMS ```echo "test" | gammu -c conf/gammu.conf -s 0 sendsms TEXT +43123456789```
+
+## [gammu]
+This section is for the first modem and is specified as ```-s 0``` above or ```"gammusection":0``` in the ```modemlist``` below
+* device   
+Is the where the modem / phone is connected to.  
+```sample E122: device = /dev/ttyUSB0```  
+* name  
+Specify a name for this modem
+* connection  
+Is the connection type for this modem.  
+```sample E122: connection = at ```
+
+## [gammu1..n]
+Specify other modems/phones connected.
+
+# smsgw.conf
+The fast forward way to configure the smsgateway is to set the ```modemlist``` in section ```[pid]```!
+
+The file has to have section [db], [pis], [pid] and [wis] in it. Don't delete them.
+
+## [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
 CRITICAL / ERROR / WARNING / INFO / DEBUG  
@@ -24,7 +55,7 @@ How many days the logfile should be kept as history.
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
 ```default: key = 7D8FAA235238F8C2```
 
-# [db]  
+## [db]  
 General database settings.
 * loglevel  
 As in [DEFAULT], only for this section.  
@@ -32,7 +63,7 @@ As in [DEFAULT], only for this section.
 As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
-* logfiledaysback 
+* logfiledaysback
 As in [DEFAULT], only for this section.
 * key
 Set it in [DEFAULT], not in here!
@@ -45,14 +76,14 @@ Defines the time in seconds how long the SMS should be kept in database.
 ```default: is 90 days and dbttl = 7776000```  
 ```sample: dbttl = 34560000 (for 400 days)```
 
-# [pis]
+## [pis]
 * loglevel  
 As in [DEFAULT], only for this section.  
 * logdirectory  
 As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
-* logfiledaysback 
+* logfiledaysback
 As in [DEFAULT], only for this section.
 * key
 Set it in [DEFAULT], not in here!
@@ -65,7 +96,7 @@ The ipaddress for the Pi Server.
 ```default: ipaddress = 127.0.0.1```  
 ```sample: ipaddress = 10.0.0.20```
 * port  
-The port on which the Pi Server should be reachable for the web socket connection established by Pi Daemon. 
+The port on which the Pi Server should be reachable for the web socket connection established by Pi Daemon.
 ```default: ipaddress = 7788```  
 ```sample: port = 7788```
 * wisurllist  
@@ -85,42 +116,40 @@ Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is e
 ```default: maxwaitpid = 10```  
 ```sample: maxwaitpid = 120```
 
-# [pid]
+## [pid]
 * loglevel  
 As in [DEFAULT], only for this section.  
 * logdirectory  
 As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
-* logfiledaysback 
+* logfiledaysback   
 As in [DEFAULT], only for this section.
-* key
+* key  
 Set it in [DEFAULT], not in here!
 A distinct ID for the Pi Daemon.  
 ```default: pidid = pid_dummy```  
 ```sample: pidid = pid_1```
-* modemlist
-   Is a list of JSON modem values. All values are mandatory. You have to **set this before starting** the code.
-** _modemid_  
+* modemlist  
+   Is a list of JSON modem values. All values are mandatory. You have to **set this before starting** the code.  
+** _modemid_ **  
   Usually the mobile phone number for that SIM card but could also be a self defined name.  
-** _regex_  
+** _regex_ **  
   List the country codes which should be handled by this modem as an regular expression.
   Append "fallback" to the regular expression "regex" to provide one ore more fallback modem in case of no target number match.  
-** _lbfactor_  
+** _lbfactor_ **   
   Use "lbfactor" to weight the distribution of SMS between modems. eg: 2 means the modem is used twice as often as with factor 1 (the regular expression and the lbcount are evaluated before)  
-** _pin_  
+** _pin_ **  
   Use **null** for no PIN.  
-** _gammusection_  
+** _gammusection_**  
   Set the section to use for modem communication using python gammu.  
-  0 for [gammu], 1 for [gammu1], etc.
-** _ctryexitcode_ 
+  0 for [gammu], 1 for [gammu1], etc.  
+** _ctryexitcode_**  
   This is added to each target number before sending.  
-** _modemname_  
+** _modemname_**   
   A free text for the description of the modem. Also seen in WIS web gui.   
 ```default: modemlist = [{}]```
-```sample: modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"1234", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}]
-
-```    
+```sample: modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"1234", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}] ```    
 Here is again the sample for better json reading.  
 ```json
 [
@@ -161,7 +190,7 @@ This is for testing only. Special SMS content is used for special answers withou
 ```default: testmode = Off```  
 ```sample: testmode = On```
 
-# [wis]
+## [wis]
 * loglevel  
 As in [DEFAULT], only for this section.
 * logfile  
@@ -184,8 +213,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> hashlib.sha512((password + salt).encode('utf-8')).hexdigest()
 '20778ba41791cdc8ac54b4f1dab8cf7602a81f256cbeb9e782263e8bb00e01794d47651351e5873f9ac82868ede75aa6719160e624f02bba4df1f94324025058'
 ```    
-    
-  
+
+
 * salt  
 **The default salt is ```changeme``` - CHANGE IT!**  
 The salt is used during the password hashing process and is also used to verify the password.  

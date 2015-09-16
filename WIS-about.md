@@ -1,4 +1,4 @@
-_**CAUTION! FOR SECURITY REASONS IT IS AN ABSOLUTLY MUST THAD YOU RUN THE WIS SERVER SSL (HTTPS) ENCRYPTED! CAUTION!**_
+_**CAUTION! FOR SECURITY REASONS IT IS AN ABSOLUTLY MUST THAT YOU RUN THE WIS SERVER SSL (HTTPS) ENCRYPTED! CAUTION!**_
 
 _The data inside the server to server communication interfaces is AES entrypted but without SSL (connection encryption) it is possible, that someone could catch this data. It may be impossible that the data itsself gets decrypted but without SSL it is possible to replay the AES encrypted requests whitch can cause various effects!_  
 
