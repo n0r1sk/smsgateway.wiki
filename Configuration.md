@@ -10,7 +10,7 @@ Has to be an absolute path to the log directory ending in /.
 ```default: is the /logs directory which is located in the same directory as the smsgw.py```  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
-The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC. 
+The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.   
 ```default: is the name of the configuration section name (db/pid/pis/wis) ending with the file extension ".log"```
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
