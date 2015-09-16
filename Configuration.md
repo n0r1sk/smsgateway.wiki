@@ -3,7 +3,7 @@ Configuration documentation
 # [DEFAULT]  
 Each of these values can be overwritten in the specific sections below.  
 * loglevel  
-CRITICAL / ERROR / WARNING / INFO / DEBUG
+CRITICAL / ERROR / WARNING / INFO / DEBUG  
 ```default: loglevel = WARNING```
 * logdirectory  
 Has to be an absolute path to the log directory ending in /.  
