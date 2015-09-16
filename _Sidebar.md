@@ -4,6 +4,7 @@
 ### Installation
 * [Setup](https://github.com/n0r1sk/smsgateway/wiki/Setup)  
 * [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
+* [Error Codes](https://github.com/n0r1sk/smsgateway/wiki/System-Error-Codes)
 
 ### WIS
 * [About](https://github.com/n0r1sk/smsgateway/wiki/WIS-about)  
