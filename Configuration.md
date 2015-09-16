@@ -18,7 +18,7 @@ How many days the logfile should be kept as history.
 ```default: logfiledaysback = 7```
 ```sample: logfiledaysback = 31```
 * key  
-Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD. This has to be set in Production to a different value. See [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration).
+Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD. **Change this in Production!** See [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration).
 ```default: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
 
 # [db]  
