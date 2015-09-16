@@ -10,15 +10,15 @@ Has to be an absolute path to the log directory ending in /.
 ```default: is the /logs directory which is located in the same directory as the smsgw.py```  
 ```sample: logdirectory = /var/log/smsgw/```
 * logfile  
-The file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.   
-```default: is the name of the configuration section name (db/pid/pis/wis) ending with the file extension ".log"```  
+The global file where the logs have to be written. Logrotation time is midnight, file encoding is UTF-8, timestamp is UTC.   
+```default: 4 logfiles are created and is the name of the configuration section name (db/pid/pis/wis) ending with the file extension ".log"```
 ```sample: logfile = smsgw.log```
 * logfiledaysback  
 How many days the logfile should be kept as history.  
 ```default: logfiledaysback = 7```
 ```sample: logfiledaysback = 31```
 * key  
-**This is the default key - change this in Production!**  
+**This is the default key - change this in production!**  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
 ```default: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
 
@@ -26,40 +26,61 @@ Communication key for data transfer encryption. Has to be the same key on every 
 General database settings.
 * loglevel  
 As in [DEFAULT], only for this section.  
+* logdirectory  
+As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
+* logfiledaysback 
+As in [DEFAULT], only for this section.
+* key
+Set it in [DEFAULT], not in here!
 * dbname  
-The name for the SMS database.  
-```sample: dbname = smsgw_db```
+The name for the SMS sqlite database.  
+```default: dbname = n0r1sk_smsgateway```
+```sample: dbname = sms_db```
 * dbttl  
 Defines the time in seconds how long the SMS should be kept in database.  
+```default: is 90 days and dbttl = 7776000```
 ```sample: dbttl = 34560000 (for 400 days)```
 
 # [pis]
 * loglevel  
+As in [DEFAULT], only for this section.  
+* logdirectory  
 As in [DEFAULT], only for this section.
 * logfile  
 As in [DEFAULT], only for this section.
+* logfiledaysback 
+As in [DEFAULT], only for this section.
+* key
+Set it in [DEFAULT], not in here!
 * pisid  
 A distinct ID for the Pi Server.  
+```default: pisid = pis-dummy```
 ```sample: pisid = pis_1```
 * ipaddress  
 The ipaddress for the Pi Server.  
+```default: ipaddress = 127.0.0.1```
 ```sample: ipaddress = 10.0.0.20```
 * port  
-The port on which the Pi Server should be reachable for the web socket connection to the Pi Daemon.  
+The port on which the Pi Server should be reachable for the web socket connection established by Pi Daemon. 
+```default: ipaddress = 7788```
 ```sample: port = 7788```
 * wisurllist  
-An URL list for the Web Interface Server/s.  
+An URL list for the Web Interface Server/s.
+```default: wisurllist = [{"url": "http://127.0.0.1:7777"}]```
 ```sample: wisurllist = [{"url": "http://10.0.0.24:7777"}, {"url": "http://10.0.0.25:7777"}]```
 * retrywisurl  
 Number of retries before switching to the next Web Interface Server in the wisurllist  
+```default: retrywisurl = 2```
 ```sample: retrywisurl = 2```
 * retrywait  
 Seconds to wait between retries.  
+```default: retrywait = 5```
 ```sample: retrywait = 5```
 * maxwaitpid  
 Seconds to wait for the delivery answer of the Pi Daemon. If the wait limit is exceeded an error is send to the Web Interface Server.  
+```default: maxwaitpid = 10```
 ```sample: maxwaitpid = 120```
 
 # [pid]
