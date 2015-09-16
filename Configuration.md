@@ -2,13 +2,13 @@ Configuration documentation
 
 Configuration files are located in the ```smsgateway/conf``` directory.
 
-# gammu.conf
+# **gammu.conf**
 Use any modem that is supported by the [gammu library](http://wammu.eu/) and has [sms feature supported](http://wammu.eu/phones/search/?q=&feature=sms&submit=Search).  
 Find your modem there and see the suggested Configuration there.
 
 ```default:``` Is prepared for 2 USB-modems with `at` connection and is tested with [HUAWEI E122](http://wammu.eu/phones/huawei/3938/)
 
-To see if gammu works with you stick try to
+To see if gammu works with your stick try to
 + print modems information ```gammu -c conf/gammu.conf -s 0 identifygammu -c ./gammurc.conf identif```
 + check if a PIN is needed ```gammu -c conf/gammu.conf -s 0 getsecuritystatus```
 + set the PIN ```gammu -c conf/gammu.conf -s 0 entersecuritycode PIN 1234```
@@ -28,7 +28,7 @@ Is the connection type for this modem.
 ## [gammu1..n]
 Specify other modems/phones connected.
 
-# smsgw.conf
+# **smsgw.conf**
 The fast forward way to configure the smsgateway is to set the ```modemlist``` in section ```[pid]```!
 
 The file has to have section [db], [pis], [pid] and [wis] in it. Don't delete them.
