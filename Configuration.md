@@ -18,7 +18,7 @@ How many days the logfile should be kept as history.
 ```default: logfiledaysback = 7```
 ```sample: logfiledaysback = 31```
 * key  
-** This is the default key - change this in Production!**  
+**This is the default key - change this in Production!**  
 Communication key for data transfer encryption. Has to be the same key on every WiS/PiS/PiD.  
 ```default: key = vniu2we8923qn65kvnv89q30gny8wq39ahngabztynwopq```
 
