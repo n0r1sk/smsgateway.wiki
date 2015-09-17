@@ -18,6 +18,7 @@
 + ```cd gammu-1.36.5/```
 + set the target installation directory: e.g.```./configure --prefix=/opt/gammu```
 + ```make install```
++ add LD_LIBRARY_PATH to system ```echo '/opt/gammu/lib' >> /etc/ld.so.conf.d/01-gammu.conf```
 
 ## Python3 PIP packages required
 + lxml (Debian/Raspbian: ```sudo pip-3<tab> --proxy http://<urlto_proxy>:<port> install lxml```
