@@ -38,6 +38,7 @@
 
 After installation you can start the smsgateway software by using the ```smsgw.py``` Python script. You could run ```smsgw.py -h``` to show the help message:   
 ```
+# ./smsgw.py
 usage: smsgw.py [-h] module
 
 SMS-Gateway start script.
@@ -64,6 +65,7 @@ To install the SMS-Gateway as system service you can start the ```install-initd-
 After run, the script will provide additional information. For example a Systemd install run:  
 
 ```
+# ./install-initd-systemd.py
 Are you using Debin initd or general systemd (initd | systemd)? [systemd]?
 Specify systemd service unit install directory or initd directory [/etc/systemd/system]:
 Specify the the daemon user the smsgateway run with [smsgw]:
