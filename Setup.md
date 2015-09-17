@@ -4,7 +4,7 @@
 ### For all components
 + Python3 (Debian/Raspbian: ```sudo apt-get install python3```)
 + Python3-pip (Debian/Raspbian: ```sudo apt-get install python3-pip```)
-+ Git (Debian/Raspbian: ```sudo apt-get install git```) 
++ Git (Debian/Raspbian: ```sudo apt-get install git```)
 
 ### For PID only
 + USB-modeswitch (Debian/Raspbian: ```sudo apt-get install usb-modeswitch```)
@@ -32,7 +32,55 @@
 ``` git clone https://github.com/n0r1sk/smsgateway.git```
 + Afterwards change the directory to the ```smsgateway``` folder. Inside you find the install-initd-systemd.py Python script. This script will install a Debian compatible System init script or a Systemd service unit. Run it with root privileges. (Debian/Raspbian/Arch: ```sudo ./install-initd-systemd.py```)
 + Verify the Gammu configuration [See the configuration help in the smsgateway wiki.](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
-+ After the installation you have to configure the smsgateway for your needs. At minimum you have to configure the ```modemlist``` key. In that case has to be set.  [See the configuration help in the smsgateway wiki.](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
++ After the installation you have to configure the smsgateway for your needs. At minimum you have to configure the ```modemlist``` key. In that case has to be set.  [See the configuration help in the smsgateway wiki.](https://github.com/n0r1sk/smsgateway/wiki/Configuration)  
+
+## Starting the smsgateway software
+
+After installation you can start the smsgateway software by using the ```smsgw.py``` Python script. You could run ```smsgw.py -h``` to show the help message:   
+```
+usage: smsgw.py [-h] module
+
+SMS-Gateway start script.
+
+positional arguments:
+  module      module to start, one of wis.py, pis.py, pid.py
+
+optional arguments:
+  -h, --help  show this help message and exit
+```  
+Every SMS-Gateway module (WIS, PIS, PID) must be started on its own. To start all modules you can type:  
+```
+# ./smsgw.py wis.py
+# ./smsgw.py pis.py
+# ./smsgw.py pid.py
+```
+
+The software will run in the background. You have to kill the equivalent process via a manual kill.
+
+### With System V init.d or Systemd
+
+To install the SMS-Gateway as system service you can start the ```install-initd-systemd.py``` script. The script will guide you through the creation process of Debian compatible System V init.d scripts or general Systemd units.
+
+After run, the script will provide additional information. For example a Systemd install run:  
+
+```
+Are you using Debin initd or general systemd (initd | systemd)? [systemd]?
+Specify systemd service unit install directory or initd directory [/etc/systemd/system]:
+Specify the the daemon user the smsgateway run with [smsgw]:
+Which module should be installed (wis | pis | pid | all)? [all]:
+To enable the service unit use:
+	systemctl enable smsgw-wis.service
+To start the service unit use:
+	systemctl start smsgw-wis.service
+To enable the service unit use:
+	systemctl enable smsgw-pis.service
+To start the service unit use:
+	systemctl start smsgw-pis.service
+To enable the service unit use:
+	systemctl enable smsgw-pid.service
+To start the service unit use:
+	systemctl start smsgw-pid.service
+```
 
 ## Getting ready for production
 + Set your own encryption ```key``` for communication between the components. [TODO link]()
