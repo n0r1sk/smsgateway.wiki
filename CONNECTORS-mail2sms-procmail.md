@@ -9,7 +9,7 @@ You **must** change ```/path/to/procmail3.py``` to the absolute path where the p
 
 ## procmail3.conf
 You have to specify all parameters. No default values are provided.
-* loglevel
+* loglevel  
 Specify the loglevel. Use ```DEBUG``` to know whats going on.   
 ```loglevel = DEBUG```
 
