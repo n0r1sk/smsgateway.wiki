@@ -12,6 +12,12 @@ You have to specify all parameters. No default values are provided.
 * loglevel  
 Specify the loglevel. Use ```DEBUG``` to know whats going on.   
 ```loglevel = DEBUG```
+* logfile  
+The logfile the logging information is going to. No path needed. The logfile will reside beside the procmail3.py script.   
+```logfile = procmail3.log```
+* smsgateway  
+The base URL under which the WIS component is reachable. In a mutli component setup you can use the loadbalancer URL.    
+```smsgateway = http://127.0.0.1:7777```
 
 ## procmail3.py
 This is the Python script you are pointing to from the procmailrc filter. Basically you not need to change anything here.
