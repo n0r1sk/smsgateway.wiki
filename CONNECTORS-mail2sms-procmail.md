@@ -18,6 +18,9 @@ The logfile the logging information is going to. No path needed. The logfile wil
 * smsgateway  
 The base URL under which the WIS component is reachable. In a mutli component setup you can use the loadbalancer URL.    
 ```smsgateway = http://127.0.0.1:7777```
+* priority
+The priority SMS are send with.   
+```priority = 1```
 
 ## procmail3.py
 This is the Python script you are pointing to from the procmailrc filter. Basically you not need to change anything here.
