@@ -6,4 +6,6 @@ If you installed Postfix and configured it you will be able to send an email fro
 
 ```# mail 43222111111@mymaildomain.com```  
 
-Just write a subject and press enter. A mail body is not needed because only the subject is used by the connector. Finally send the email by pressing ```Ctrl+D```.
+Just write a subject and press enter. A mail body is not needed because only the subject is used by the connector. Finally send the email by pressing ```Ctrl+D```.   
+
+Have fun!
