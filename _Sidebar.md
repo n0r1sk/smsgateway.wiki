@@ -23,3 +23,4 @@
 ### CONNECTORS
 * [About](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-about)
 * [Mail2SMS - Procmail](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2sms-procmail)
+* [Sending Email2SMS](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2sms-procmail-sending-sms)
