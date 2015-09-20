@@ -7,7 +7,7 @@ This connector provides a simple procmailrc filter and an appropriate Python3 sc
 At our working side we are using Postfix as mail2sms SMTP server. At least you have to configure the following ```main.cf``` parameters.   
 
 ```
-mydestination = $myhostname, localhost.at.strabag.com, mydomain.com, localhost
+mydestination = $myhostname, mymaildomain.com, localhost.at.strabag.com, localhost
 mailbox_command = /usr/bin/procmail
 ```
 
