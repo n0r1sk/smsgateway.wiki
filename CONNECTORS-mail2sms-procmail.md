@@ -3,6 +3,14 @@ This connector provides a simple procmailrc filter and an appropriate Python3 sc
 
 **Currently only the SUBJECT ist passed to the SMS-Gateway!**
 
+## Postfix example configuration
+At our working side we are using Postfix as mail2sms SMTP server. At least you have to configure the following ```main.cf``` parameters.   
+
+```
+mydestination = $myhostname, localhost.at.strabag.com, mydomain.com, localhost
+mailbox_command = /usr/bin/procmail
+```
+
 ## procmailrc
 The procmailrc file is the procmail filter. It will forward all incoming e-Mail to the Python script that is configured here.  
 You **must** change ```/path/to/procmail3.py``` to the absolute path where the procmail3.py script resides.
