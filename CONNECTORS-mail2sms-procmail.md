@@ -1,6 +1,10 @@
 # Mail2SMS - Procmail - Connector
 This connector provides a simple procmailrc filter and an appropriate Python3 script that process the incoming e-Mail data to send it to the SMS-Gateway.  
 
+Many software products only support email notifications and are not providing a simple way to extend the base software to handle REST calls to third party software.
+
+With the [email2sms](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2sms-procmail) connector you can extend any email compatible software with SMS notification as result.   
+
 **Currently only the SUBJECT ist passed to the SMS-Gateway!**
 
 ## Postfix example configuration
