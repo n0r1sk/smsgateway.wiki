@@ -22,6 +22,7 @@
 + ```tar -jxvf gammu-1.36.5.tar.bz2```
 + ```cd gammu-1.36.5/```
 + set the target installation directory: e.g.```./configure --prefix=/opt/gammu```
++ ```make```
 + ```make install```
 + add LD_LIBRARY_PATH to system  
 ```echo '/opt/gammu/lib' >> /etc/ld.so.conf.d/01-gammu.conf && ldconfig```
