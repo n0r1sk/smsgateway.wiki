@@ -5,6 +5,7 @@
 + Python3 (Debian/Raspbian: ```sudo apt-get install python3```)
 + Python3-pip (Debian/Raspbian: ```sudo apt-get install python3-pip```)
 + Git (Debian/Raspbian: ```sudo apt-get install git```)
++ libxml2-dev (Debian/Raspbian: ```sudo apt-get install libxml2-dev```)
 
 ### For PID only
 + USB-modeswitch (Debian/Raspbian: ```sudo apt-get install usb-modeswitch```)
