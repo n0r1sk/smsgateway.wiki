@@ -16,6 +16,7 @@
 + Gammu in Version 1.34.0 or higher (Arch: ```sudo pacman -S gammu```, Debian/Raspbian: ```get the code and compile it: ```)
 
 #### Compile Gammu 1.36.5 on Debain/Raspbian
++ ```sudo su```
 + ```apt-get install cmake```
 + ```wget "http://dl.cihar.com/gammu/releases/gammu-1.36.5.tar.bz2"```
 + ```tar -jxvf gammu-1.36.5.tar.bz2```
@@ -24,6 +25,7 @@
 + ```make install```
 + add LD_LIBRARY_PATH to system  
 ```echo '/opt/gammu/lib' >> /etc/ld.so.conf.d/01-gammu.conf && ldconfig```
+
 
 ## Python3 PIP packages required
 + lxml (Debian/Raspbian: ```sudo pip-3<tab> --proxy http://<urlto_proxy>:<port> install lxml```
