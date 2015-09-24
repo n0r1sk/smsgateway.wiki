@@ -33,7 +33,7 @@
 + pycrypto (Debian/Raspbian: ```sudo pip-3<tab> install pycrypto```)
 + cherrypy (Debian/Raspbian: ```sudo pip-3<tab> install cherrypy```)
 + ldap3 (Debian/Raspbian: ```sudo pip-3<tab> install ldap3```) Raspbain: Error at datachunk = u'butternut squash' ... is ok
-+ python-gammu (Arch: ```pacman -S python-gammu```, Debian/Raspbian: ```export PATH=/opt/gammu/bin:$PATH
++ python-gammu (Arch: ```pacman -S python-gammu```, Debian/Raspbian: ```export PATH=/opt/gammu/bin:$PATH  
 sudo PKG_CONFIG_PATH=/opt/gammu/lib/pkgconfig pip-3.<tab> install python-gammu``` where ```/opt/gammu``` has to match the ```--prefix``` specified at compiling Gammu)
 
 ## Installing smsgateway software
