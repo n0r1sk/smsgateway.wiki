@@ -9,7 +9,7 @@
 + cmake (Debian8: ```sudo apt-get install cmake```)
 + zlib1g-dev (Debian8: ```sudo apt-get install zlib1g-dev```)
 + libxml2-dev (Debian8: ```sudo apt-get install libxml2-dev ```)
-+ libxslt-dev (Debian8: ```sudo apt-get install libxslt-dev ```)
++ libxslt-dev (Debian8: ```sudo apt-get install libxslt1-dev ```)
 
 
 ### For PID only
