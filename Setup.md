@@ -14,8 +14,8 @@
 
 ### For PID only
 + USB-modeswitch (Debian8: ```sudo apt-get install usb-modeswitch```)
-+ If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian8: ```vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
-+ Gammu in Version 1.34.0 or higher (Arch: ```sudo pacman -S gammu```, Debian/Raspbian: ```get the code and compile it: ```)
++ If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian8: ```sodo vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
++ Gammu in Version 1.34.0 or higher (Debian8: ```get the code and compile it: ```)
 
 #### Compile Gammu 1.36.5 on Debain8
 + ```sudo su```  
