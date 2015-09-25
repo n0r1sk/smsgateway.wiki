@@ -2,30 +2,39 @@
 
 ## Software requirement
 ### For all components
-+ Python3 (Debian/Raspbian: ```sudo apt-get install python3```)
-+ Python3-pip (Debian/Raspbian: ```sudo apt-get install python3-pip```)
-+ Git (Debian/Raspbian: ```sudo apt-get install git```)
++ Python3 (Debian8: ```sudo apt-get install python3```)
++ Python3-pip (Debian8: ```sudo apt-get install python3-pip```)
++ Git (Debian8: ```sudo apt-get install git```)
++ pkg-config (Debian8: ```sudo apt-get intall pkg-config```)
++ cmake (Debian8: ```sudo apt-get install cmake```)
++ zlib1g-dev (Debian8: ```sudo apt-get install zlib1g-dev```)
++ libxml2-dev (Debian8: ```sudo apt-get install libxml2-dev ```)
++ libxslt-dev (Debian8: ```sudo apt-get install libxslt1-dev ```)
+
 
 ### For PID only
-+ USB-modeswitch (Debian/Raspbian: ```sudo apt-get install usb-modeswitch```)
-+ If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian/Raspbian/Arch: ```vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
-+ Gammu in Version 1.34.0 or higher (Arch: ```sudo pacman -S gammu```, Debian/Raspbian: ```get the code and compile it: ```)
++ USB-modeswitch (Debian8: ```sudo apt-get install usb-modeswitch```)
++ If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian8: ```sodo vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
++ Gammu in Version 1.34.0 or higher (Debian8: ```get the code and compile it: ```)
 
-#### Compile Gammu 1.36.5 on Debain/Raspbian
-+ ```apt-get install cmake```
+#### Compile Gammu 1.36.5 on Debain8
++ ```sudo su```  
 + ```wget "http://dl.cihar.com/gammu/releases/gammu-1.36.5.tar.bz2"```
 + ```tar -jxvf gammu-1.36.5.tar.bz2```
 + ```cd gammu-1.36.5/```
-+ set the target installation directory: e.g.```./configure --prefix=/opt/gammu```
++ ```./configure```
++ ```make```
 + ```make install```
++ ```ldconfig```
+
 
 ## Python3 PIP packages required
-+ lxml (Debian/Raspbian: ```sudo pip-3<tab> --proxy http://<urlto_proxy>:<port> install lxml```
-+ ws4py (Debian/Raspbian: ```sudo pip-3<tab> install ws4py```) Raspbain: Error at yield from self... is ok
-+ pycrypto (Debian/Raspbian: ```sudo pip-3<tab> install pycrypto```)
-+ cherrypy (Debian/Raspbian: ```sudo pip-3<tab> install cherrypy```)
-+ ldap3 (Debian/Raspbian: ```sudo pip-3<tab> install ldap3```) Raspbain: Error at datachunk = u'butternut squash' ... is ok
-+ python-gammu (Arch: ```pacman -S python-gammu```, Debian/Raspbian: ```PKG_CONFIG_PATH=/opt/gammu/lib/pkgconfig pip-3.<tab> install python-gammu``` where ```/opt/gammu``` has to match the ```--prefix``` specified at compiling Gammu)
++ lxml (Debian8: ```sudo pip3 --proxy http://<urlto_proxy>:<port> install lxml```
++ ws4py (Debian8: ```sudo pip3 install ws4py```) Raspbain: Error at yield from self... is ok
++ pycrypto (Debian8: ```sudo pip3 install pycrypto```)
++ cherrypy (Debian8: ```sudo pip3> install cherrypy```)
++ ldap3 (Debian8: ```sudo pip3 install ldap3```) Raspbain: Error at datachunk = u'butternut squash' ... is ok
++ python-gammu (Debian8: ```sudo pip3 install python-gammu```
 
 ## Installing smsgateway software
 + To install the smsgateway software just git clone it:  

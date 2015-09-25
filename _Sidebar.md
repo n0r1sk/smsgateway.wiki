@@ -19,3 +19,8 @@
 ### PID
 * [About](https://github.com/n0r1sk/smsgateway/wiki/PID-about)
 * [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration#pid)
+
+### CONNECTORS
+* [About](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-about)
+* [Mail2SMS - Procmail](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2sms-procmail)
+* [Sending Email2SMS](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2sms-procmail-sending-sms)
