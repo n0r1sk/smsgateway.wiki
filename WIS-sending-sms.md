@@ -31,7 +31,7 @@ The content must be URL and UTF-8 encoded if you are using other letters than AS
 Must be an positive integer number. The higher the priority the earlier the SMS will be send. The ordering is made through an order by in the SQlite sql statement.    
 ```sample: 1```
 * mobile  
-The mobile number to send the SMS to. It must not start with a + sign nor with additional zeros!    
+The mobile number to send the SMS to. It must not start with a + sign nor with additional zeros! So for e.g. Austria all numbers have to start with the country code ```43```.    
 ```sample: 43664987654321```
 * appid
 An appid which will be shown up in the web gui.    
