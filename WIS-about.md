@@ -19,6 +19,10 @@ Beside this the WIS component handles additional tasks:
 # Behind the scene technology
 The WIS server provides the rest web services for a lot of internal communication parts and for AJAX GUI handling.
 
+## Overview
+A graphical overview of components involved. .
+<img src="https://github.com/n0r1sk/smsgateway/wiki/images/smsgw_wis.png">
+
 ## Threads
 On startup the WIS will try to retrieve routing information from one of his WIS peers as configurated in the configuration file. Afterwards it will start two threads. One thread, called watchdog, and one thread called router
 
@@ -35,3 +39,6 @@ The PIS server sends a register request to the WIS server including an UUID. Thi
 
 # SMS interfaces
 [To send an SMS you have to trigger a special URL](https://github.com/n0r1sk/smsgateway/wiki/WIS-sending-sms). In the future it is planned to provide a JSON based rest interface in addition.
+
+# Configuration
+For a quick run on a single host installation you don't have to change the configuration. For production use and/or if you want to change things [see the configuration help in the smsgateway wiki.](https://github.com/n0r1sk/smsgateway/wiki/Configuration)
