@@ -1,4 +1,5 @@
 # On systems running Linux
+The following manual installation was tested on Debian8.
 
 ## Software requirement
 ### For all components
@@ -94,5 +95,5 @@ To start the service unit use:
 ```
 
 ## Getting ready for production
-+ Set your own encryption ```key``` for communication between the components. [TODO link]()
-+ Set your own ```.pem``` for HTTPS communication files [TODO link]()
++ Set your own encryption ```key``` for communication between the components. [TODO #38](https://github.com/n0r1sk/smsgateway/issues/38)
++ Set your own ```.pem``` for HTTPS communication files [TODO #38](https://github.com/n0r1sk/smsgateway/issues/38)

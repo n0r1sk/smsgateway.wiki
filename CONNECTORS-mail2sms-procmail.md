@@ -7,6 +7,10 @@ With the [email2sms](https://github.com/n0r1sk/smsgateway/wiki/CONNECTORS-mail2s
 
 **Currently only the SUBJECT ist passed to the SMS-Gateway!**
 
+## Overview
+A graphical overview of components involved. .
+<img src="https://github.com/n0r1sk/smsgateway/wiki/images/smsgw_mail2sms.png">
+
 ## Postfix example configuration
 At our working side we are using Postfix as mail2sms SMTP server. At least you have to configure the following ```main.cf``` parameters.   
 
