@@ -9,7 +9,7 @@ Find your modem there and see the suggested Configuration there.
 ```default:``` Is prepared for 2 USB-modems with `at` connection and is tested with [HUAWEI E122](http://wammu.eu/phones/huawei/3938/)
 
 To see if gammu works with your stick try to
-+ print modems information ```gammu -c conf/gammu.conf -s 0 identifygammu -c ./gammurc.conf identif```
++ print modems information ```gammu -c conf/gammu.conf -s 0 identify```
 + check if a PIN is needed ```gammu -c conf/gammu.conf -s 0 getsecuritystatus```
 + set the PIN ```gammu -c conf/gammu.conf -s 0 entersecuritycode PIN 1234```
 + send a SMS ```echo "test" | gammu -c conf/gammu.conf -s 0 sendsms TEXT +43123456789```

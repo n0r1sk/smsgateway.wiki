@@ -14,8 +14,8 @@ Now this new version of the smsgateway has a lot of additional features and func
 + The modem information, called routing information, is transfered between the WIS server with a RIP based algorithm
 + Retriev all SMS information from all WIS servers in routing through any WIS server
 + Full UTF-8 support of SMS text including multipart SMS
-+ No need to know which modem is the responsible for which country exit code on REST usage
++ No need to know which modem is the responsible to send SMS messages for which country code on REST usage
 + Encrypted server to server communication
 + Loadbalancing of the REST interface through Apache httpd reverse proxy possible
-+ Scalability and availability
++ Scalability and availability by splitting the components
 + Use any modem that is supported by the [gammu library](http://wammu.eu/) and has [sms feature supported](http://wammu.eu/phones/search/?q=&feature=sms&submit=Search).
