@@ -95,5 +95,4 @@ To start the service unit use:
 ```
 
 ## Getting ready for production
-+ Set your own encryption ```key``` for communication between the components. [TODO #38](https://github.com/n0r1sk/smsgateway/issues/38)
-+ Set your own ```.pem``` for HTTPS communication files [TODO #38](https://github.com/n0r1sk/smsgateway/issues/38)
+[To get up and running a productive environment you have at least to change the important default sections in the configuration file.](https://github.com/n0r1sk/smsgateway/wiki/Configuration) The important sections in the configuration are **written in bold text. CHANGE THEM! Otherwise you will face mature security problems!**
