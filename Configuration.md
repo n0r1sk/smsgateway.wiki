@@ -174,7 +174,7 @@ Here is again the sample for better json reading.
 ]
 ```
 * pisurllist  
-  Set the websocket uri to one ore more PIS.
+  Set the websocket uri to one ore more PIS.  
 ```default: pisurllist = [{"url": "ws://127.0.0.1:7788"}]```  
 ```sample: pisurllist = [{"url": "ws://127.0.0.1:7788"}, {"url": "ws://127.0.0.1:7799"}]```
 * retrypisurl  
@@ -185,8 +185,24 @@ Number of retries before switching to the next Pi Server in the pisurllist
 Seconds to wait between retries.  
 ```default: retrywait = 5```  
 ```sample: retrywait = 15```
+* wrapgammu  
+Using Gammu CLI instead of Python Gammu.  
+```default: wrapgammu = Off```  
+```sample: wrapgammu = On```
+* gammucmd  
+Absolute path gammu command - used when wrapgammu is on.  
+```default: gammucmd = gammu```  
+```sample: gammucmd = /opt/gammu/bin/gammu```  
+* gammudebug  
+Enable Gammu Debugging  
+```default: gammudebug = Off```  
+```sample: gammudebug = On```  
+* gammudebugfile  
+Name of the Logfile for Gammu debugging. Is created in the logdirectory.  
+```default: gammudebugfile = gammu.log```  
+```sample: gammudebugfile = /tmp/gammu.log```  
 * testmode  
-This is for testing only. Special SMS content is used for special answers without the need of a modem.
+This is for testing only. Special SMS content is used for special answers without the need of a modem.  
 ```default: testmode = Off```  
 ```sample: testmode = On```
 
