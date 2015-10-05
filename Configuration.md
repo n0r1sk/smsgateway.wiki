@@ -145,11 +145,11 @@ A distinct ID for the Pi Daemon.
   Set the section to use for modem communication using python gammu.  
   0 for [gammu], 1 for [gammu1], etc.  
 ** _ctryexitcode_**  
-  This is added to each target number before sending.  
+  This is replacing the + sign at each target number before sending.  
 ** _modemname_**   
   A free text for the description of the modem. Also seen in WIS web gui.   
 ```default: modemlist = [{}]```
-```sample: modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"1234", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"00", "modemname":"Room 2"}] ```    
+```sample: modemlist = [{"modemid":"0043123456789", "regex":"(\\+43|\\+49|fallback)", "lbfactor":1, "pin":"1234", "gammusection":0, "ctryexitcode":"00",  "modemname":"Room 1"}, {"modemid":"0043987654321", "regex":"(\\+43)", "lbfactor":2, "pin":null, "gammusection":1, "ctryexitcode":"+", "modemname":"Room 2"}] ```    
 Here is again the sample for better json reading.  
 ```json
 [
@@ -168,7 +168,7 @@ Here is again the sample for better json reading.
     "lbfactor": 2,
     "pin": null,
     "gammusection": 1,
-    "ctryexitcode": "00",
+    "ctryexitcode": "+",
     "modemname": "Room 2 use null for no pin"
   }
 ]
