@@ -18,11 +18,12 @@ The following manual installation was tested on Debian8.
 + If you plan to run the PID without root privileges change the owner of the usb-device in usb-modeswitch rules (Debian8: ```sodo vi /lib/udev/rules.d/40-usb_modeswitch.rules```) Add ```OWNER="username"``` to the line starting with ```KERNEL=="ttyUSB*", OWNER="username", ATTRS.....```
 + Gammu in Version 1.34.0 or higher (Debian8: ```get the code and compile it: ```)
 
-#### Compile Gammu 1.36.5 on Debain8
+#### Compile Gammu 1.36.6 on Debain8
++ Using verison 1.36.6 or higher has more throughput if you decide to use the smsgateway in wrapped mode.
 + ```sudo su```  
-+ ```wget "http://dl.cihar.com/gammu/releases/gammu-1.36.5.tar.bz2"```
-+ ```tar -jxvf gammu-1.36.5.tar.bz2```
-+ ```cd gammu-1.36.5/```
++ ```wget "http://dl.cihar.com/gammu/releases/gammu-1.36.6.tar.bz2"```
++ ```tar -jxvf gammu-1.36.6.tar.bz2```
++ ```cd gammu-1.36.6/```
 + ```./configure```
 + ```make```
 + ```make install```
