@@ -190,8 +190,7 @@ Using Gammu CLI instead of Python Gammu.
 ```default: wrapgammu = Off```  
 ```sample: wrapgammu = On```
 * gammucmd  
-Absolute path gammu command - used when wrapgammu is on.  
-```default: gammucmd = gammu```  
+Absolute path gammu command - needed if when wrapgammu is on.    
 ```sample: gammucmd = /opt/gammu/bin/gammu```  
 * gammudebug  
 Enable Gammu Debugging  
