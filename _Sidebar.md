@@ -10,7 +10,7 @@
 * [About](https://github.com/n0r1sk/smsgateway/wiki/WIS-about)  
 * [Screenshots](https://github.com/n0r1sk/smsgateway/wiki/WIS-screenshots)
 * [Sending SMS](https://github.com/n0r1sk/smsgateway/wiki/WIS-sending-sms)
-* [Logging to Logstash](https://github.com/n0r1sk/smsgateway/wiki/WIS-logstash.md)
+* [Logging to Logstash](https://github.com/n0r1sk/smsgateway/wiki/WIS-logstash)
 * [Configuration](https://github.com/n0r1sk/smsgateway/wiki/Configuration#wis)
 
 ### PIS
