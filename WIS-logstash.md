@@ -4,7 +4,7 @@ After applying the needed Logstash configuration in the [configuration file](htt
 
 ## CURL call
 Through the following CURL call, the submission of the SMS-Gateway events to Logstash is triggerd.   
-```curl -XPOST 'http://10.123.12.12:7777/smsgateway/api/stats/logstash' -H "Content-Type: application/json" -d '{"token": "yourconfiguredtokenhere"}'```  
+```curl -XPOST 'http://127.0.0.1:7777/smsgateway/api/stats/logstash' -H "Content-Type: application/json" -d '{"token": "yourconfiguredtokenhere"}'```  
 
 A usual response will look like the following output.  
 ```{"all" : 83, "pro" : 83}```  
