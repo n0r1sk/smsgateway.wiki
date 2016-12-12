@@ -1,3 +1,7 @@
+# Unlock E112
+source: http://entsperren.at/unlock_huawei.php
+
+# Disable storage mode
 If the USB modem stick is in storage mode (default) mode, there will be no /dev/ttyUSB device file and therefore the modem is not usable for the smsgateway.
 
 To disable the storage mode of a Huawei 122, follow the following steps:
