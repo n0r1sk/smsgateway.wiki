@@ -239,7 +239,7 @@ The salt is used during the password hashing process and is also used to verify 
 The wisid should be set to an unique value inside the smsgateway infrastructure. It will be displayed on the web gui as modems are connected through PIS servers.  
 ```default: nowisid```   
 ```sample: wis1```  
-<img src="https://github.com/n0r1sk/smsgateway/wiki/images/smsgw-wis-wisid.png">
+![](https://github.com/n0r1sk/smsgateway/wiki/images/smsgw-wis-wisid.png)
 * ipaddress  
 This defines the ipaddress which is used by the smsgateway for the WIS module.  
 ```default: 127.0.0.1```  
